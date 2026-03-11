@@ -84,7 +84,7 @@ tr:hover { background: #fff4e6; }
 .aviso { font-size: 0.82rem; color: #cc6100; margin-top: 6px; }
 
 /* Badges */
-.cuenta-rut { background: #004dff; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.8rem; }
+.cuenta-rut { background: #004dff; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.8rem;margin: 2px; display: inline-block; }
 .cuenta-ahorro { background: #ff7900; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.8rem; margin: 2px; display: inline-block; }
 
 /* Mensaje flotante */
